@@ -1,0 +1,9 @@
+# Dados brutos pesados do IBGE (baixar via FTP oficial)
+data/raw/*
+!data/raw/.gitkeep
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
